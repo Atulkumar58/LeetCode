@@ -333,6 +333,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0095-unique-binary-search-trees-ii](https://github.com/Atulkumar58/LeetCode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Atulkumar58/LeetCode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Atulkumar58/LeetCode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0278-first-bad-version](https://github.com/Atulkumar58/LeetCode/tree/master/0278-first-bad-version) |
 | [0450-delete-node-in-a-bst](https://github.com/Atulkumar58/LeetCode/tree/master/0450-delete-node-in-a-bst) |
 | [0493-reverse-pairs](https://github.com/Atulkumar58/LeetCode/tree/master/0493-reverse-pairs) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Atulkumar58/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
@@ -1440,4 +1441,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Atulkumar58/LeetCode/tree/master/1201-ugly-number-iii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Atulkumar58/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
